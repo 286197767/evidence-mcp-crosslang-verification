@@ -1,0 +1,311 @@
+{
+  "language": "csharp",
+  "results": [
+    {
+      "id": "a-01",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": true,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [
+          "file:a-01.csv",
+          "slots:2026-01-01T00:00:00Z..2026-01-01T00:00:09Z expected=10 valid=10",
+          "heartbeat:2026-01-01T00:00:00Z..2026-01-01T00:00:20Z",
+          "record_errors:0"
+        ],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "complete",
+        "is_truncated": false,
+        "complete_for_requested_scope": true,
+        "completeness_category": "complete",
+        "completeness_basis": "complete"
+      }
+    },
+    {
+      "id": "a-02",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": false,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "scope_coverage_unproven",
+        "completeness_basis": "scope_coverage_unproven"
+      }
+    },
+    {
+      "id": "a-03",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 1,
+        "scope_coverage_proven": false,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "record_errors",
+        "completeness_basis": "record_errors"
+      }
+    },
+    {
+      "id": "a-04",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 1,
+        "scope_coverage_proven": false,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "record_errors",
+        "completeness_basis": "record_errors"
+      }
+    },
+    {
+      "id": "a-05",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": true,
+        "results_exhausted": false,
+        "cap_has_more": true,
+        "basis_refs": [
+          "file:a-05.csv",
+          "slots:2026-01-01T00:00:00Z..2026-01-01T00:00:09Z expected=10 valid=10",
+          "heartbeat:2026-01-01T00:00:00Z..2026-01-01T00:00:20Z",
+          "record_errors:0"
+        ],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "result_limit_reached",
+        "completeness_basis": "result_limit_reached"
+      }
+    },
+    {
+      "id": "a-06",
+      "bundle": {
+        "source_exhausted": false,
+        "record_errors": 0,
+        "scope_coverage_proven": false,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "source_scan_incomplete",
+        "completeness_basis": "source_scan_incomplete"
+      }
+    },
+    {
+      "id": "a-07",
+      "bundle": {
+        "source_exhausted": false,
+        "record_errors": null,
+        "scope_coverage_proven": false,
+        "results_exhausted": null,
+        "cap_has_more": null,
+        "basis_refs": [],
+        "declared_start": null,
+        "declared_end": null,
+        "observed_first": null,
+        "observed_last": null
+      },
+      "assessment": {
+        "fetch_status": "failed",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "failed",
+        "completeness_basis": "failed"
+      }
+    },
+    {
+      "id": "a-08",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": true,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [
+          "file:a-08.csv",
+          "slots:2026-01-01T00:00:00Z..2026-01-01T00:00:09Z expected=10 valid=10",
+          "heartbeat:2026-01-01T00:00:00Z..2026-01-01T00:00:20Z",
+          "record_errors:0"
+        ],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "denied",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "denied",
+        "completeness_basis": "denied"
+      }
+    },
+    {
+      "id": "a-09",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": true,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [
+          "file:a-09.csv",
+          "slots:2026-01-01T00:00:10Z..2026-01-01T00:00:14Z expected=5 valid=5",
+          "heartbeat:2026-01-01T00:00:00Z..2026-01-01T00:00:20Z",
+          "record_errors:0"
+        ],
+        "declared_start": "2026-01-01T00:00:10Z",
+        "declared_end": "2026-01-01T00:00:15Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "complete",
+        "is_truncated": false,
+        "complete_for_requested_scope": true,
+        "completeness_category": "complete",
+        "completeness_basis": "complete"
+      }
+    },
+    {
+      "id": "a-10",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": false,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [],
+        "declared_start": "2026-01-01T00:00:20Z",
+        "declared_end": "2026-01-01T00:00:30Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "scope_coverage_unproven",
+        "completeness_basis": "scope_coverage_unproven"
+      }
+    },
+    {
+      "id": "a-11",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": false,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:10Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "partial",
+        "is_truncated": true,
+        "complete_for_requested_scope": false,
+        "completeness_category": "scope_coverage_unproven",
+        "completeness_basis": "scope_coverage_unproven"
+      }
+    },
+    {
+      "id": "a-12",
+      "bundle": {
+        "source_exhausted": true,
+        "record_errors": 0,
+        "scope_coverage_proven": true,
+        "results_exhausted": true,
+        "cap_has_more": false,
+        "basis_refs": [
+          "file:a-12.csv",
+          "slots:2026-01-01T00:00:00Z..2026-01-01T00:00:00Z expected=1 valid=1",
+          "heartbeat:2026-01-01T00:00:00Z..2026-01-01T00:00:20Z",
+          "record_errors:0"
+        ],
+        "declared_start": "2026-01-01T00:00:00Z",
+        "declared_end": "2026-01-01T00:00:01Z",
+        "observed_first": "2026-01-01T00:00:00Z",
+        "observed_last": "2026-01-01T00:00:20Z"
+      },
+      "assessment": {
+        "fetch_status": "complete",
+        "is_truncated": false,
+        "complete_for_requested_scope": true,
+        "completeness_category": "complete",
+        "completeness_basis": "complete"
+      }
+    }
+  ],
+  "notes": [
+    "runtime: .NET SDK 10.0.402 (net10.0), pure C#, System.Text.Json only, no third-party packages; invoked through run.sh which builds once and then runs the produced dll directly so build/telemetry output never reaches stdout.",
+    "guard: the five gate fields must all exist and be boolean or null; record_errors must exist and be a JSON integer >= 0 or null (negative, boolean, string, float such as 3.0, exponent form and overflow are rejected); basis_refs must be an array of strings (a missing or null basis_refs is read as empty, which is then rejected whenever scope_coverage_proven == true); the four time fields may be omitted (treated as null) but if present must be strict UTC RFC 3339 strings YYYY-MM-DDTHH:MM:SS[.1..9 digits](Z|z|+00:00|-00:00) denoting a real calendar instant (non-UTC offsets such as +08:00 and space separators are rejected).",
+    "guard: validation order is bundle-is-object, gate fields (source_exhausted, scope_coverage_proven, results_exhausted, cap_has_more), record_errors, basis_refs, four time fields, then terminal_status; the first violation is reported as {\"id\": ..., \"error\": \"...\"} with messages prefixed 'guard:', 'terminal:', 'adapter:' or 'case:'.",
+    "guard: terminal_status accepts only null, \"failed\" or \"denied\"; any other value or type is rejected with an error entry (SPEC 3.1).",
+    "kernel: tri-state nulls are kept as C# bool? / long? and tested with lifted comparisons ('record_errors != 0', 'field != true', 'cap_has_more != false'), so null is never collapsed into false/0; priority order and basis strings follow SPEC 3.2 exactly (cap_has_more == true -> category/basis 'result_limit_reached'; cap_has_more == null -> category 'result_limit_reached' and basis 'result_limit_unknown').",
+    "adapter/open-point basis_refs: the naming granularity chosen for basis_refs when scope_coverage_proven == true is exactly the ordered list [\"file:<basename of csv_path>\", \"slots:<firstSlot>..<lastSlot> expected=<n> valid=<n>\", \"heartbeat:<firstHeartbeat>..<lastHeartbeat>\", \"record_errors:0\"], timestamps normalized as yyyy-MM-ddTHH:mm:ssZ (fractional part only when non-zero); for a window that contains no expected slot the slots ref is \"slots:none expected=0 valid=0\".",
+    "adapter/open-point undated corrupt lines: a corrupt line without a parseable UTC timestamp is attributed to a request window iff the window intersects the closed span [first dated row, last dated row] of the file (dated rows include dated corrupt rows); if the file has no dated rows at all the undated corrupt lines are attributed to every window. Each such line adds 1 to record_errors for an attributed window.",
+    "adapter/open-point coverage boundary: heartbeat coverage is the closed interval [first heartbeat, last heartbeat] and the half-open window [start, end) is inside iff first_hb <= start and end <= last_hb. A window reaching past the last heartbeat is treated as known-not-covered (scope_coverage_proven = false); null is used only when no slot plan can be built at all (no heartbeats in the file).",
+    "adapter/open-point duplicates: a second valid frame for the same slot is NOT counted in record_errors; it only makes scope_coverage_proven = false, because every expected slot must hold exactly one valid frame. By the same rule an off-grid valid frame inside the window is not a record_error either, but it blocks the proof: valid frames inside the window must map one-to-one onto the expected slots.",
+    "adapter record_errors composition: corrupt rows that carry a parseable UTC timestamp in column 2 (frame with illegal/non-finite payload or missing payload, heartbeat with unexpected payload, unknown kind) and whose timestamp lies in [start, end) + attributed undated corrupt lines; corrupt rows outside the window are ignored. A frame payload is valid only if it is a finite number in invariant culture (NaN, Infinity, empty, thousands separators, trailing units are all invalid).",
+    "adapter/open-point encoding and newlines: the CSV is decoded as UTF-8 (invalid sequences replaced), one leading BOM is stripped, CRLF, LF and lone CR are all accepted as line separators, blank lines are ignored, any line starting with '#' is treated as a metadata/comment line ('# CAPTURE_ERROR' detected case-insensitively, value sets source_exhausted = false), and a 'kind,utc,payload' header line is skipped. frame_period is read from '# capture frame_period=<n>s|ms|m' metadata and defaults to 1s when absent; the slot origin is the earliest heartbeat and slots are origin + k*period for integer k >= 0 computed in exact ticks.",
+    "adapter: an unreadable or missing file yields bundle {source_exhausted:false, record_errors:null, scope_coverage_proven:false, results_exhausted:null, cap_has_more:null, basis_refs:[], declared_start:null, declared_end:null, observed_first:null, observed_last:null} and terminal_status 'failed'; an explicit terminal_status supplied by the case (e.g. 'denied') is kept instead of 'failed'.",
+    "adapter: declared_start / declared_end echo the request start / end strings verbatim; observed_first / observed_last are the min / max timestamps among valid dated rows (heartbeats plus valid frames); none of these four fields takes part in any proof.",
+    "adapter: cap_limit compares against valid frames inside the window counted per row (duplicates included); cap_has_more = true and results_exhausted = false only when that count exceeds cap_limit, otherwise cap_has_more = false and results_exhausted = true. start must be strictly earlier than end, otherwise an error entry is returned.",
+    "output: one compact UTF-8 JSON object on stdout without BOM and without trailing text; non-ASCII characters are not escaped. A fatal input problem (unparseable JSON, missing task/cases, unknown task) yields results: [] plus a 'fatal: ...' note instead of crashing."
+  ]
+}
